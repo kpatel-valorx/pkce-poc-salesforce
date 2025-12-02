@@ -161,6 +161,7 @@ export class AuthService {
     this.instanceUrl.set(null);
     localStorage.removeItem('sf_access_token');
     localStorage.removeItem('sf_instance_url');
+    localStorage.removeItem('sf_code_verifier');
     // Note: This does not revoke token on Salesforce side.
   }
 }
