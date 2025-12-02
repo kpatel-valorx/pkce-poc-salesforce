@@ -1,0 +1,21 @@
+<div class="container">
+  <h1>Salesforce PKCE Demo (Angular)</h1>
+
+  <div class="status">
+    <p *ngIf="!isLoggedIn">Status: Logged out</p>
+    <p *ngIf="isLoggedIn">Status: Logged in</p>
+  </div>
+
+  <div class="actions">
+    <button (click)="login()" *ngIf="!isLoggedIn" [disabled]="loading()">Login to Salesforce</button>
+    <button (click)="fetchAccounts()" *ngIf="isLoggedIn" [disabled]="loading()">Get 100 Accounts</button>
+    <button (click)="logout()" *ngIf="isLoggedIn" [disabled]="loading()">Logout</button>
+  </div>
+
+  <div class="loading" *ngIf="loading()">Loading...</div>
+  <div class="error" *ngIf="error()">Error: {{ error() }}</div>
+
+  <ul *ngIf="accounts().length > 0">
+    <li *ngFor="let acc of accounts()">{{ acc.Name }} ({{ acc.Id }}) - {{ acc.Type || '—' }}</li>
+  </ul>
+</div>

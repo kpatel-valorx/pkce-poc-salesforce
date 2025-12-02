@@ -51,6 +51,10 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+          "options": {
+            "proxyConfig": "src/proxy.conf.json",
+            "port": 8080
+          },
           "configurations": {
             "production": {
               "buildTarget": "AngularClient:build:production"
@@ -81,5 +85,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "57826376-14b1-465f-a771-cf68b1cb987f"
   }
 }

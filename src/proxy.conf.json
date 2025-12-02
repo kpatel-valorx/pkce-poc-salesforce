@@ -1,0 +1,12 @@
+{
+  "/services": {
+    "target": "https://login.salesforce.com",
+    "secure": true,
+    "changeOrigin": true
+  },
+  "/data": {
+    "target": "https://orgfarm-c81d49d506-dev-ed.develop.my.salesforce.com",
+    "secure": true,
+    "changeOrigin": true
+  }
+}
